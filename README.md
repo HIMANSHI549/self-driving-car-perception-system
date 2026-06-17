@@ -1,6 +1,26 @@
-# Self-Driving Car Project
+# 🚗 Self-Driving Car Perception System
+
+An end-to-end autonomous driving perception pipeline combining
+Steering Angle Prediction, Lane Segmentation, and Object Detection
+using Deep Learning and Computer Vision.
+
+Built using TensorFlow, OpenCV, and YOLO11.
 
 Computer vision pipeline for autonomous driving simulation using steering angle regression, lane segmentation, and object detection.
+
+## Skills Demonstrated
+
+- Deep Learning
+- Computer Vision
+- TensorFlow
+- YOLO11
+- OpenCV
+- Object Detection
+- Semantic Segmentation
+- Regression Models
+- Python
+- Real-Time Inference
+- Software Engineering
 
 ## Features
 
@@ -8,6 +28,24 @@ Computer vision pipeline for autonomous driving simulation using steering angle 
 - **Lane segmentation** — YOLO11 lane model
 - **Object detection** — YOLO11 segmentation model
 - **Full simulator** — Runs all models together with a visual steering wheel overlay
+
+## Dataset
+
+### Steering Dataset
+
+- Approximately 45,000 driving frames
+- Labels stored in data.txt
+- Steering values converted from degrees to radians
+
+### Lane Segmentation Dataset
+
+- Annotated lane masks
+- Trained using YOLO11 segmentation
+
+### Object Detection Dataset
+
+- Road scene object annotations
+- YOLO11 compatible format
 
 ## Project Structure
 
@@ -38,6 +76,60 @@ py -3.13 -m venv .venv
 .venv\Scripts\activate
 py -3.13 -m pip install -e .
 ```
+## System Architecture
+
+Input Dashcam Frame
+        │
+        ▼
+ ┌───────────────────┐
+ │ Steering CNN      │
+ └───────────────────┘
+        │
+        ▼
+ Steering Angle
+
+        │
+
+ ┌───────────────────┐
+ │ YOLO11 Lane Seg   │
+ └───────────────────┘
+        │
+        ▼
+ Lane Masks
+
+        │
+
+ ┌───────────────────┐
+ │ YOLO11 Object Seg │
+ └───────────────────┘
+        │
+        ▼
+ Detected Objects
+
+        │
+        ▼
+
+Integrated Driving Visualization
+
+## Models Used
+
+### Steering Angle Regression
+
+- NVIDIA End-to-End CNN Architecture
+- Input Resolution: 200 × 66
+- Output: Steering Angle (Radians)
+- Framework: TensorFlow
+
+### Lane Segmentation
+
+- YOLO11 Segmentation Model
+- Trained on custom lane dataset
+
+### Object Detection
+
+- YOLO11 Segmentation Model
+- Detects road objects and obstacles
+
 
 ## Train Steering Model
 
@@ -84,12 +176,50 @@ run_steering
 run_segmentation
 run_fsd_inference
 ```
+## Results
+
+| Component | Result |
+|------------|---------|
+| Steering Prediction | Smooth steering estimation |
+| Lane Segmentation | Accurate lane boundary extraction |
+| Object Detection | Real-time obstacle identification |
+| Simulator | Successful integrated pipeline |
+
+## 🎥 Demo
+
+The complete simulator performs:
+
+- Real-time steering angle prediction
+- Lane segmentation
+- Object detection and segmentation
+- Steering wheel visualization
+
+Demo Video:
+
+assets/SDC_video.mp4
 
 ## Tests
 
 ```bash
 py -3.13 -m pytest tests/
 ```
+## Challenges Addressed
+
+- Real-time multi-model inference
+- Steering angle smoothing
+- Lane segmentation integration
+- Object segmentation overlay
+- Memory optimization for YOLO inference
+- Synchronization of perception modules
+
+## Future Work
+
+- Traffic sign recognition
+- Vehicle tracking
+- Path planning
+- Adaptive cruise control
+- Autonomous braking
+- Model quantization for edge deployment
 
 ## Requirements
 
@@ -99,3 +229,14 @@ py -3.13 -m pytest tests/
 - Ultralytics YOLO
 
 ## See `requirements.txt` for the full list.
+
+## Author
+
+Himanshi
+
+B.Tech Communication & Computer Engineering
+(Honors in AI & DS)
+
+
+GitHub:
+https://github.com/HIMANSHI549
