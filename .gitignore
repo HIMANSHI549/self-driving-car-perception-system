@@ -1,0 +1,44 @@
+# Dataset
+data/driving_dataset/
+
+# Models
+saved_models/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# PyTorch
+*.pt
+
+# TensorFlow checkpoints
+*.ckpt
+*.meta
+*.index
+*.data-00000-of-00001
+
+# Logs
+logs/
+*.log
+
+# Build
+build/
+dist/
+*.egg-info/
+
+# OS
+.DS_Store
+Thumbs.db
