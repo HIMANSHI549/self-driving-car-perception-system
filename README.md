@@ -1,4 +1,4 @@
-# 🚗 Self-Driving Car Perception System
+# 🚗 RoadMind AI - Self-Driving Car Perception System
 
 An end-to-end autonomous driving perception pipeline combining
 Steering Angle Prediction, Lane Segmentation, and Object Detection
